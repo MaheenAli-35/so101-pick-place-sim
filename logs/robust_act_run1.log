@@ -1,0 +1,432 @@
+
+=== Robustness tests on act_run1 ===
+--- normal
++ env RAND=0.02 python eval_policy.py act_run1 20 4000
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/card0: Permission denied
+
+input action None 
+input next.reward 0.0 
+input next.done False 
+input next.truncated False 
+input info {} 
+input observation.images.top (1, 3, 240, 320) torch.float32
+input observation.state (1, 6) torch.float32
+first action: [ 0.014 -0.007 -0.012 -0.028  0.01   0.016]
+t=  0.0s dist=0.276 grip_act=0.02 grip_real=0.00 cube=(0.218,0.016,0.013)
+t=  1.0s dist=0.127 grip_act=0.99 grip_real=0.96 cube=(0.218,0.016,0.012)
+t=  2.0s dist=0.045 grip_act=1.50 grip_real=1.50 cube=(0.218,0.016,0.012)
+t=  3.0s dist=0.010 grip_act=1.51 grip_real=1.52 cube=(0.214,0.016,0.004)
+t=  4.0s dist=0.019 grip_act=0.57 grip_real=0.60 cube=(0.224,0.018,0.013)
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 5, 18) | aim height = 9 mm
+t=  5.0s dist=0.015 grip_act=0.11 grip_real=0.10 cube=(0.219,0.017,0.012)
+t=  6.0s dist=0.015 grip_act=0.11 grip_real=0.11 cube=(0.223,0.019,0.041)
+t=  7.0s dist=0.015 grip_act=0.11 grip_real=0.11 cube=(0.219,0.018,0.076)
+t=  8.0s dist=0.016 grip_act=0.11 grip_real=0.10 cube=(0.217,0.146,0.081)
+t=  9.0s dist=0.016 grip_act=0.11 grip_real=0.11 cube=(0.171,0.215,0.068)
+t= 10.0s dist=0.016 grip_act=0.10 grip_real=0.10 cube=(0.165,0.206,0.044)
+t= 11.0s dist=0.068 grip_act=1.50 grip_real=1.25 cube=(0.170,0.199,0.022)
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 1/20: SUCCESS | steps 5555 | cube end (0.170, 0.199, 0.022) | 48s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 2/20: SUCCESS | steps 5560 | cube end (0.174, 0.199, 0.022) | 95s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 2, 22) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 3/20: SUCCESS | steps 5556 | cube end (0.172, 0.193, 0.022) | 145s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 24) | aim height = 9 mm
+closest gripper-cube distance (m): 0.011 | max gripper action: 1.51
+trial 4/20: SUCCESS | steps 5556 | cube end (0.174, 0.205, 0.022) | 198s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 5/20: SUCCESS | steps 5558 | cube end (0.171, 0.197, 0.022) | 251s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 6/20: SUCCESS | steps 5552 | cube end (0.170, 0.206, 0.022) | 320s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 7/20: SUCCESS | steps 5558 | cube end (0.171, 0.199, 0.022) | 376s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 8/20: SUCCESS | steps 5556 | cube end (0.172, 0.204, 0.022) | 431s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 9/20: SUCCESS | steps 5567 | cube end (0.170, 0.197, 0.022) | 490s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 7, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 10/20: SUCCESS | steps 5552 | cube end (0.169, 0.200, 0.022) | 548s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 3, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 11/20: SUCCESS | steps 5543 | cube end (0.168, 0.191, 0.022) | 602s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 5, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 12/20: SUCCESS | steps 5551 | cube end (0.159, 0.199, 0.022) | 656s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 13/20: SUCCESS | steps 5540 | cube end (0.172, 0.201, 0.022) | 713s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 2, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 14/20: SUCCESS | steps 5548 | cube end (0.168, 0.193, 0.022) | 765s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 15/20: SUCCESS | steps 5559 | cube end (0.171, 0.195, 0.022) | 818s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 16/20: SUCCESS | steps 5540 | cube end (0.172, 0.195, 0.022) | 875s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 17/20: SUCCESS | steps 5566 | cube end (0.170, 0.198, 0.022) | 931s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -0, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 18/20: SUCCESS | steps 5559 | cube end (0.173, 0.198, 0.022) | 987s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 3, 22) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 19/20: SUCCESS | steps 5523 | cube end (0.170, 0.185, 0.022) | 1043s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 9, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.012 | max gripper action: 1.51
+trial 20/20: SUCCESS | steps 5526 | cube end (0.170, 0.202, 0.022) | 1099s
+act_run1: 20/20 success = 100%  (seed 4000)
+--- bright:0.7
++ env RAND=0.02 IMGMOD=bright:0.7 python eval_policy.py act_run1 20 4000
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/card0: Permission denied
+
+input action None 
+input next.reward 0.0 
+input next.done False 
+input next.truncated False 
+input info {} 
+input observation.images.top (1, 3, 240, 320) torch.float32
+input observation.state (1, 6) torch.float32
+first action: [ 0.014 -0.007 -0.012 -0.023  0.01   0.018]
+t=  0.0s dist=0.276 grip_act=0.02 grip_real=0.00 cube=(0.218,0.016,0.013)
+t=  1.0s dist=0.125 grip_act=1.01 grip_real=0.97 cube=(0.218,0.016,0.012)
+t=  2.0s dist=0.045 grip_act=1.50 grip_real=1.50 cube=(0.218,0.016,0.012)
+t=  3.0s dist=0.010 grip_act=1.50 grip_real=1.52 cube=(0.214,0.016,0.004)
+t=  4.0s dist=0.018 grip_act=0.56 grip_real=0.59 cube=(0.222,0.017,0.014)
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 4, 18) | aim height = 9 mm
+t=  5.0s dist=0.014 grip_act=0.11 grip_real=0.10 cube=(0.217,0.017,0.014)
+t=  6.0s dist=0.014 grip_act=0.11 grip_real=0.11 cube=(0.222,0.018,0.043)
+t=  7.0s dist=0.013 grip_act=0.11 grip_real=0.11 cube=(0.216,0.017,0.078)
+t=  8.0s dist=0.013 grip_act=0.11 grip_real=0.10 cube=(0.214,0.147,0.082)
+t=  9.0s dist=0.013 grip_act=0.11 grip_real=0.11 cube=(0.168,0.213,0.069)
+t= 10.0s dist=0.014 grip_act=0.11 grip_real=0.10 cube=(0.162,0.205,0.045)
+t= 11.0s dist=0.030 grip_act=1.50 grip_real=1.50 cube=(0.161,0.197,0.022)
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 1/20: SUCCESS | steps 5543 | cube end (0.161, 0.197, 0.022) | 57s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 2/20: SUCCESS | steps 5550 | cube end (0.170, 0.205, 0.022) | 116s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 0, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 3/20: SUCCESS | steps 5559 | cube end (0.161, 0.194, 0.022) | 172s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 29) | aim height = 9 mm
+closest gripper-cube distance (m): 0.011 | max gripper action: 1.51
+trial 4/20: SUCCESS | steps 5556 | cube end (0.172, 0.204, 0.022) | 228s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 5/20: SUCCESS | steps 5558 | cube end (0.171, 0.198, 0.022) | 287s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -1, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 6/20: SUCCESS | steps 5539 | cube end (0.173, 0.207, 0.022) | 344s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 7/20: SUCCESS | steps 5542 | cube end (0.171, 0.207, 0.022) | 401s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -3, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 8/20: SUCCESS | steps 5553 | cube end (0.173, 0.206, 0.022) | 459s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 9/20: SUCCESS | steps 5555 | cube end (0.172, 0.206, 0.022) | 519s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 7, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 10/20: SUCCESS | steps 5542 | cube end (0.171, 0.197, 0.022) | 579s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 0, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 11/20: SUCCESS | steps 5552 | cube end (0.169, 0.198, 0.022) | 635s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 5, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 12/20: SUCCESS | steps 5539 | cube end (0.172, 0.199, 0.022) | 711s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -0, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 13/20: SUCCESS | steps 5538 | cube end (0.170, 0.198, 0.022) | 802s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 14/20: SUCCESS | steps 5551 | cube end (0.170, 0.201, 0.022) | 869s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 0, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 15/20: SUCCESS | steps 5551 | cube end (0.169, 0.197, 0.022) | 928s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 16/20: SUCCESS | steps 5535 | cube end (0.169, 0.197, 0.022) | 989s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -1, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 17/20: SUCCESS | steps 5571 | cube end (0.158, 0.198, 0.022) | 1047s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 18/20: SUCCESS | steps 5559 | cube end (0.173, 0.198, 0.022) | 1104s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 1, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 19/20: SUCCESS | steps 5564 | cube end (0.160, 0.194, 0.022) | 1162s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 8, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.012 | max gripper action: 1.51
+trial 20/20: SUCCESS | steps 5525 | cube end (0.171, 0.201, 0.022) | 1220s
+act_run1: 20/20 success = 100%  (seed 4000)
+--- bright:1.3
++ env RAND=0.02 IMGMOD=bright:1.3 python eval_policy.py act_run1 20 4000
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/card0: Permission denied
+
+input action None 
+input next.reward 0.0 
+input next.done False 
+input next.truncated False 
+input info {} 
+input observation.images.top (1, 3, 240, 320) torch.float32
+input observation.state (1, 6) torch.float32
+first action: [ 0.014 -0.007 -0.012 -0.024  0.01   0.017]
+t=  0.0s dist=0.276 grip_act=0.02 grip_real=0.00 cube=(0.218,0.016,0.013)
+t=  1.0s dist=0.127 grip_act=1.00 grip_real=0.96 cube=(0.218,0.016,0.012)
+t=  2.0s dist=0.045 grip_act=1.50 grip_real=1.50 cube=(0.218,0.016,0.012)
+t=  3.0s dist=0.010 grip_act=1.51 grip_real=1.52 cube=(0.214,0.016,0.004)
+t=  4.0s dist=0.017 grip_act=0.58 grip_real=0.60 cube=(0.223,0.018,0.013)
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 5, 17) | aim height = 9 mm
+t=  5.0s dist=0.015 grip_act=0.11 grip_real=0.10 cube=(0.218,0.019,0.013)
+t=  6.0s dist=0.014 grip_act=0.11 grip_real=0.11 cube=(0.222,0.019,0.042)
+t=  7.0s dist=0.013 grip_act=0.11 grip_real=0.11 cube=(0.217,0.018,0.076)
+t=  8.0s dist=0.013 grip_act=0.11 grip_real=0.10 cube=(0.215,0.145,0.081)
+t=  9.0s dist=0.014 grip_act=0.11 grip_real=0.11 cube=(0.169,0.214,0.069)
+t= 10.0s dist=0.014 grip_act=0.10 grip_real=0.10 cube=(0.162,0.206,0.045)
+t= 11.0s dist=0.030 grip_act=1.48 grip_real=1.42 cube=(0.161,0.197,0.022)
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 1/20: SUCCESS | steps 5558 | cube end (0.161, 0.197, 0.022) | 57s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 2/20: SUCCESS | steps 5565 | cube end (0.172, 0.199, 0.022) | 114s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -0, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 3/20: SUCCESS | steps 5521 | cube end (0.168, 0.189, 0.022) | 171s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -0, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.013 | max gripper action: 1.51
+trial 4/20: SUCCESS | steps 5568 | cube end (0.169, 0.198, 0.022) | 226s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 5/20: SUCCESS | steps 5524 | cube end (0.171, 0.205, 0.022) | 282s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 6/20: SUCCESS | steps 5554 | cube end (0.172, 0.207, 0.022) | 337s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 7/20: SUCCESS | steps 5560 | cube end (0.173, 0.198, 0.022) | 396s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -4, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 8/20: SUCCESS | steps 5571 | cube end (0.159, 0.200, 0.022) | 453s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 9/20: SUCCESS | steps 5554 | cube end (0.174, 0.207, 0.022) | 510s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 8, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 10/20: SUCCESS | steps 5549 | cube end (0.170, 0.202, 0.022) | 565s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 3, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 11/20: SUCCESS | steps 5549 | cube end (0.170, 0.193, 0.022) | 628s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 6, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 12/20: SUCCESS | steps 5547 | cube end (0.170, 0.200, 0.022) | 685s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -0, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 13/20: SUCCESS | steps 5537 | cube end (0.171, 0.199, 0.022) | 741s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 3, 22) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 14/20: SUCCESS | steps 5552 | cube end (0.170, 0.190, 0.022) | 798s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 2, 29) | aim height = 9 mm
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 15/20: SUCCESS | steps 5568 | cube end (0.169, 0.197, 0.022) | 854s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 0, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 16/20: SUCCESS | steps 5539 | cube end (0.171, 0.194, 0.022) | 924s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 17/20: SUCCESS | steps 5571 | cube end (0.170, 0.197, 0.022) | 1030s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -0, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.52
+trial 18/20: SUCCESS | steps 5567 | cube end (0.169, 0.195, 0.022) | 1079s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 1, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 19/20: SUCCESS | steps 5588 | cube end (0.157, 0.195, 0.022) | 1133s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 10, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.012 | max gripper action: 1.51
+trial 20/20: SUCCESS | steps 5526 | cube end (0.169, 0.199, 0.022) | 1192s
+act_run1: 20/20 success = 100%  (seed 4000)
+--- noise:0.03
++ env RAND=0.02 IMGMOD=noise:0.03 python eval_policy.py act_run1 20 4000
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/card0: Permission denied
+
+input action None 
+input next.reward 0.0 
+input next.done False 
+input next.truncated False 
+input info {} 
+input observation.images.top (1, 3, 240, 320) torch.float32
+input observation.state (1, 6) torch.float32
+first action: [ 0.015 -0.007 -0.012 -0.018  0.011  0.02 ]
+t=  0.0s dist=0.276 grip_act=0.02 grip_real=0.00 cube=(0.218,0.016,0.013)
+t=  1.0s dist=0.126 grip_act=1.01 grip_real=0.97 cube=(0.218,0.016,0.012)
+t=  2.0s dist=0.045 grip_act=1.50 grip_real=1.50 cube=(0.218,0.016,0.012)
+t=  3.0s dist=0.010 grip_act=1.50 grip_real=1.52 cube=(0.214,0.016,0.004)
+t=  4.0s dist=0.017 grip_act=0.55 grip_real=0.59 cube=(0.223,0.018,0.013)
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 6, 17) | aim height = 9 mm
+t=  5.0s dist=0.015 grip_act=0.11 grip_real=0.11 cube=(0.219,0.019,0.013)
+t=  6.0s dist=0.016 grip_act=0.11 grip_real=0.11 cube=(0.225,0.019,0.042)
+t=  7.0s dist=0.015 grip_act=0.11 grip_real=0.11 cube=(0.219,0.017,0.077)
+t=  8.0s dist=0.015 grip_act=0.11 grip_real=0.10 cube=(0.217,0.147,0.081)
+t=  9.0s dist=0.016 grip_act=0.11 grip_real=0.11 cube=(0.171,0.213,0.067)
+t= 10.0s dist=0.017 grip_act=0.10 grip_real=0.10 cube=(0.165,0.201,0.041)
+t= 11.0s dist=0.036 grip_act=1.49 grip_real=1.45 cube=(0.168,0.184,0.022)
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 1/20: SUCCESS | steps 5506 | cube end (0.168, 0.184, 0.022) | 63s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -4, 23) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 2/20: SUCCESS | steps 5525 | cube end (0.172, 0.210, 0.022) | 131s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -1, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 3/20: SUCCESS | steps 5557 | cube end (0.166, 0.197, 0.022) | 198s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 0, 32) | aim height = 9 mm
+closest gripper-cube distance (m): 0.011 | max gripper action: 1.51
+trial 4/20: SUCCESS | steps 5555 | cube end (0.170, 0.197, 0.022) | 278s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 0, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 5/20: SUCCESS | steps 5558 | cube end (0.171, 0.198, 0.022) | 357s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -4, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 6/20: SUCCESS | steps 5545 | cube end (0.172, 0.208, 0.022) | 434s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 22) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 7/20: SUCCESS | steps 5554 | cube end (0.173, 0.207, 0.022) | 515s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -6, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.52
+trial 8/20: SUCCESS | steps 5503 | cube end (0.173, 0.212, 0.022) | 591s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -4, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 9/20: SUCCESS | steps 5549 | cube end (0.173, 0.208, 0.022) | 656s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, 7, 16) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 10/20: SUCCESS | steps 5465 | cube end (0.170, 0.186, 0.022) | 720s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 0, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.008 | max gripper action: 1.51
+trial 11/20: SUCCESS | steps 5559 | cube end (0.173, 0.201, 0.022) | 789s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 4, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 12/20: SUCCESS | steps 5533 | cube end (0.169, 0.191, 0.022) | 854s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 26) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 13/20: SUCCESS | steps 5529 | cube end (0.170, 0.204, 0.022) | 936s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, 3, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.01 | max gripper action: 1.51
+trial 14/20: SUCCESS | steps 5544 | cube end (0.168, 0.192, 0.022) | 1003s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 15/20: SUCCESS | steps 5560 | cube end (0.172, 0.198, 0.022) | 1076s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -1, 26) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.51
+trial 16/20: SUCCESS | steps 5532 | cube end (0.169, 0.199, 0.022) | 1151s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -2, 17) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 17/20: SUCCESS | steps 5565 | cube end (0.160, 0.202, 0.022) | 1220s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-3, -2, 21) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 18/20: SUCCESS | steps 5559 | cube end (0.172, 0.196, 0.022) | 1298s
+  closing starts t=4.1s: cube in gripper frame (mm) = (-4, -2, 18) | aim height = 9 mm
+closest gripper-cube distance (m): 0.009 | max gripper action: 1.52
+trial 19/20: SUCCESS | steps 5561 | cube end (0.163, 0.203, 0.022) | 1374s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 6, 20) | aim height = 9 mm
+closest gripper-cube distance (m): 0.013 | max gripper action: 1.51
+trial 20/20: SUCCESS | steps 5444 | cube end (0.169, 0.185, 0.022) | 1443s
+act_run1: 20/20 success = 100%  (seed 4000)
+--- shift:5
++ env RAND=0.02 IMGMOD=shift:5 python eval_policy.py act_run1 20 4000
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/renderD128: Permission denied
+
+libEGL warning: failed to open /dev/dri/card0: Permission denied
+
+input action None 
+input next.reward 0.0 
+input next.done False 
+input next.truncated False 
+input info {} 
+input observation.images.top (1, 3, 240, 320) torch.float32
+input observation.state (1, 6) torch.float32
+first action: [ 0.031 -0.026  0.013  0.052  0.02   0.068]
+t=  0.0s dist=0.276 grip_act=0.07 grip_real=0.00 cube=(0.218,0.016,0.013)
+t=  1.0s dist=0.106 grip_act=1.11 grip_real=1.07 cube=(0.218,0.016,0.012)
+t=  2.0s dist=0.048 grip_act=1.50 grip_real=1.50 cube=(0.218,0.016,0.012)
+t=  3.0s dist=0.032 grip_act=1.43 grip_real=1.47 cube=(0.218,0.016,0.012)
+  closing starts t=4.0s: cube in gripper frame (mm) = (-2, 21, 22) | aim height = 10 mm
+t=  4.0s dist=0.031 grip_act=0.43 grip_real=0.49 cube=(0.218,0.016,0.012)
+t=  5.0s dist=0.038 grip_act=0.11 grip_real=0.10 cube=(0.218,0.016,0.012)
+t=  6.0s dist=0.050 grip_act=0.10 grip_real=0.10 cube=(0.218,0.016,0.012)
+t=  7.0s dist=0.075 grip_act=0.11 grip_real=0.11 cube=(0.218,0.016,0.012)
+t=  8.0s dist=0.155 grip_act=0.11 grip_real=0.10 cube=(0.218,0.016,0.012)
+t=  9.0s dist=0.210 grip_act=0.11 grip_real=0.11 cube=(0.218,0.016,0.012)
+t= 10.0s dist=0.199 grip_act=0.19 grip_real=0.16 cube=(0.218,0.016,0.012)
+t= 11.0s dist=0.199 grip_act=1.50 grip_real=1.50 cube=(0.218,0.016,0.012)
+t= 12.0s dist=0.209 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 13.0s dist=0.214 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 14.0s dist=0.214 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 15.0s dist=0.213 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 16.0s dist=0.214 grip_act=1.48 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 17.0s dist=0.214 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 18.0s dist=0.214 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+t= 19.0s dist=0.214 grip_act=1.49 grip_real=1.49 cube=(0.218,0.016,0.012)
+closest gripper-cube distance (m): 0.03 | max gripper action: 1.52
+trial 1/20: FAIL | steps 10000 | cube end (0.218, 0.016, 0.012) | 125s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 17, 22) | aim height = 9 mm
+closest gripper-cube distance (m): 0.025 | max gripper action: 1.52
+trial 2/20: FAIL | steps 10000 | cube end (0.209, 0.010, 0.012) | 260s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 14, 22) | aim height = 9 mm
+closest gripper-cube distance (m): 0.016 | max gripper action: 1.52
+trial 3/20: SUCCESS | steps 5470 | cube end (0.169, 0.195, 0.022) | 328s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 12, 34) | aim height = 10 mm
+closest gripper-cube distance (m): 0.021 | max gripper action: 1.52
+trial 4/20: FAIL | steps 10000 | cube end (0.211, -0.002, 0.012) | 451s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 20, 27) | aim height = 10 mm
+closest gripper-cube distance (m): 0.031 | max gripper action: 1.53
+trial 5/20: FAIL | steps 10000 | cube end (0.227, -0.002, 0.012) | 581s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-4, 18, 11) | aim height = 9 mm
+closest gripper-cube distance (m): 0.019 | max gripper action: 1.52
+trial 6/20: FAIL | steps 10000 | cube end (0.196, -0.001, 0.012) | 760s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 19, 22) | aim height = 10 mm
+closest gripper-cube distance (m): 0.027 | max gripper action: 1.52
+trial 7/20: FAIL | steps 10000 | cube end (0.213, 0.012, 0.012) | 876s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-3, 16, 23) | aim height = 9 mm
+closest gripper-cube distance (m): 0.018 | max gripper action: 1.52
+trial 8/20: FAIL | steps 10000 | cube end (0.216, 0.036, 0.012) | 988s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-4, 15, 19) | aim height = 9 mm
+closest gripper-cube distance (m): 0.021 | max gripper action: 1.52
+trial 9/20: FAIL | steps 10000 | cube end (0.203, 0.002, 0.012) | 1123s
+  closing starts t=4.0s: cube in gripper frame (mm) = (-2, 22, 22) | aim height = 10 mm
